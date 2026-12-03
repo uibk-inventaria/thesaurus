@@ -130,7 +130,7 @@ The SKOS Thesaurus Workshop (`*.html`) is licensed under the [Apache License 2.0
 
 ## Citation
 
-> Christina Antenhofer, Elisabeth Gruber-Tokić, Gerald Hiebel, Ingrid Matschinegg, Milena Peralta Friedburg, Claudia Posch and Gerhard Rampl, *Inventaria Thesaurus*, University of Innsbruck, 2026. [DOI or URL]
+> Christina Antenhofer, Elisabeth Gruber-Tokić, Gerald Hiebel, Ingrid Matschinegg, Milena Peralta Friedburg, Claudia Posch and Gerhard Rampl, *Inventaria Thesaurus*, University of Innsbruck, 2026. DOI: 10.5281/zenodo.24540626
 
 ## Contact
 
